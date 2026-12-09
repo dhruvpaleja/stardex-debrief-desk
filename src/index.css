@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Inter Display"; src: url("./fonts/inter.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "JBMono"; src: url("./fonts/jb400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+@theme {
+  --font-sans: "Inter Display", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JBMono", ui-monospace, monospace;
+  --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+  --color-bg: #edf3f9;
+  --color-card: #ffffff;
+  --color-ink: #0b0f19;
+  --color-mute: #5d6270;
+  --color-soft: #8a8f9c;
+  --color-line: #d6dce2;
+  --color-violet: #493ac9;
+  --color-btn: #4e29ee;
+  --color-lilac: #dce0f4;
+  --color-sky: #bde2ff;
+}
+
+html { background: var(--color-bg); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); overflow-x: hidden; }
+::selection { background: var(--color-sky); }
+.kin { font-weight: 700; letter-spacing: -0.05em; line-height: 0.95; }
+.serif { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.02em; }
+.mono { font-family: var(--font-mono); letter-spacing: 0.02em; font-variant-ligatures: none; }
+.btn { display: inline-flex; align-items: center; gap: .5rem; padding: .72rem 1.1rem; border-radius: 9px; font-size: 15px; font-weight: 600; transition: transform .2s, background .2s, box-shadow .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-p { background: var(--color-btn); color: #fff; box-shadow: 0 1px 0 rgba(255,255,255,.25) inset, 0 6px 18px -8px rgba(78,41,238,.7); }
+.btn-p:hover { background: #4320d9; }
+.btn-ghost { background: #fff; border: 1px solid var(--color-line); color: var(--color-ink); }
+.frame { background: #fff; border: 1px solid var(--color-line); border-radius: 14px; box-shadow: 0 1px 2px rgba(11,15,25,.04), 0 12px 32px -18px rgba(11,15,25,.18); }
+mark.hl { background: transparent; color: inherit; border-bottom: 1.5px dotted rgba(73,58,201,.45); transition: background .25s, border-color .25s; }
+mark.hl.on { background: #e3defd; border-bottom: 2px solid var(--color-violet); border-radius: 3px; }
+@keyframes marq { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+.marq { animation: marq 60s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marq { animation: none; } }
